@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper given under preferred-citation."
+title: "Lean 4 formalization of \"Sharp energy estimates for the elastic confinement problem\""
+type: software
+authors:
+  - family-names: Conti
+    given-names: Sergio
+    affiliation: "Universität Bonn"
+    orcid: "https://orcid.org/0000-0001-7987-9174"
+  - family-names: Maggi
+    given-names: Francesco
+    affiliation: "The University of Texas at Austin"
+    orcid: "https://orcid.org/0000-0003-2509-5360"
+repository-code: "https://github.com/sergioconti/elastic-confinement"
+license: Apache-2.0
+version: "1"
+date-released: "2026-12-31"
+keywords:
+  - thin elastic sheets
+  - confinement
+  - crumpling
+  - energy scaling
+  - Föppl–von Kármán
+  - nonlinear plate theory
+  - calculus of variations
+  - Lean 4
+  - Mathlib
+preferred-citation:
+  type: article
+  title: "Sharp energy estimates for the elastic confinement problem"
+  authors:
+    - family-names: Conti
+      given-names: Sergio
+      orcid: "https://orcid.org/0000-0001-7987-9174"
+    - family-names: Maggi
+      given-names: Francesco
+      orcid: "https://orcid.org/0000-0003-2509-5360"
+  year: 2026

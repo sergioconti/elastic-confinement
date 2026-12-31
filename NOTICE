@@ -1,0 +1,19 @@
+Lean 4 formalization of "Sharp energy estimates for the elastic confinement problem"
+https://github.com/sergioconti/elastic-confinement
+Copyright 2026 Sergio Conti, Francesco Maggi
+
+This product includes a definition derived from the Lean project DeGiorgi
+(https://github.com/scottnarmstrong/DeGiorgi, arXiv:2604.05984),
+Copyright 2026 Scott Armstrong and Julia Kempe, licensed under the Apache
+License, Version 2.0: the definition HasWeakPartialDeriv in
+Confinement/Statement.lean is a verbatim copy of DeGiorgi.HasWeakPartialDeriv,
+as distributed in the library rigidity (https://github.com/sergioconti/rigidity),
+on which this project depends.
+
+The lower bounds (Confinement/LowerBound.lean and
+Confinement/ThreeD/LowerBound.lean) use the library logconfinement
+(https://github.com/sergioconti/logconfinement), Copyright 2026 Sergio Conti,
+Patrick Dondl, licensed under the Apache License, Version 2.0. The definitions
+IsW22Disk in Confinement/Statement.lean and IsW12Plate, sobolevEnergy3d in
+Confinement/StatementThreeD.lean are taken from there, with the radius of the
+disk as in this project.

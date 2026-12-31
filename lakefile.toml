@@ -1,0 +1,33 @@
+name = "elastic-confinement"
+version = "0.1.0"
+keywords = ["math"]
+allowNonModules = true  # files do not use the `module` system; silences Lake's per-import warnings
+defaultTargets = ["Confinement"]
+restoreAllArtifacts = true  # puts all compiled files into `.lake`, `scripts/check.sh` needs them there
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+weak.linter.style.header = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "rigidity"
+git = "https://github.com/sergioconti/rigidity.git"
+rev = "dbd2244e7e323f4e58c4d28d979ac808deecefba"
+
+# The lower bound in Theorem 1.1, for Sobolev maps of the unit disk.
+[[require]]
+name = "logconfinement"
+git = "https://github.com/sergioconti/logconfinement.git"
+rev = "40f90865a6ffba1871b8de72a4dfba3bb95ffc16"
+
+# Mathlib last, so that its versions of the shared dependencies take precedence.
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "Confinement"
